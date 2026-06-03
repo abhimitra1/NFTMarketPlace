@@ -1,0 +1,9 @@
+{
+  "name": "CUTM Badge #1",
+  "description": "NFT demo for B.Tech CSE on Sepolia.",
+  "image": "https://emerald-general-prawn-48.mypinata.cloud/ipfs/QmYMoqTkzX1tLF69c3KAxSjAkSojyJX2KTxGpNp58i44Cj",
+  "attributes": [
+    {"trait_type": "Department", "value": "CSE"},
+    {"trait_type": "Campus", "value": "BBSR"}
+  ]
+}
